@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skin &amp; Shine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ["'Cormorant Garamond'", "serif"],
+              body: ["'DM Sans'", "sans-serif"],
+            },
+            colors: {
+              blush: {
+                50: "#fdf6f0",
+                100: "#fce9db",
+                200: "#f8ceaf",
+                300: "#f3ab7c",
+                400: "#ed8047",
+                500: "#e85f23",
+                600: "#d94619",
+              },
+              stone: {
+                850: "#1c1917",
+              }
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body { font-family: 'DM Sans', sans-serif; }
+      h1, h2, h3, .font-display { font-family: 'Cormorant Garamond', serif; }
+    </style>
+  </head>
+  <body class="bg-stone-50 text-stone-800 antialiased">
+    <div id="root"></div>
+  </body>
+</html>
